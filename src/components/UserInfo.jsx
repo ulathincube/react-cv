@@ -1,17 +1,39 @@
 import Form from './Form';
 import FormInput from './FormInput';
 import Heading from './Heading';
-import Button from './Button';
+import ButtonControls from './ButtonControls';
 
-function UserInfo() {
+function UserInfo({
+  onUserEnter: { setEmail, setName, setContact },
+  user: { name, email, contact },
+  onShowDisplay,
+}) {
   return (
     <>
       <Heading title='User Information' />
       <Form>
-        <FormInput type='text' label='Full Name' id='name' />
-        <FormInput type='email' label='Email Address' id='email' />
-        <FormInput type='tel' label='Phone Number' id='tel' />
-        <Button />
+        <FormInput
+          onFormEnter={setName}
+          formText={name}
+          type='text'
+          label='Full Name'
+          id='name'
+        />
+        <FormInput
+          onFormEnter={setEmail}
+          formText={email}
+          type='email'
+          label='Email Address'
+          id='email'
+        />
+        <FormInput
+          onFormEnter={setContact}
+          formText={contact}
+          type='number'
+          label='Phone Number'
+          id='number'
+        />
+        <ButtonControls onButtonPress={onShowDisplay} />
       </Form>
     </>
   );
