@@ -1,6 +1,6 @@
 import styles from '../styles/InfoDisplay.module.css';
 
-function InfoDisplay({ user }) {
+function InfoDisplay({ user, study, experience }) {
   return (
     <section className={styles.display}>
       <article className={styles.article}>
@@ -9,14 +9,15 @@ function InfoDisplay({ user }) {
         <p>{user.contact}</p>
       </article>
       <article className={styles.article}>
-        <p>School</p>
-        <p>Study</p>
-        <p>Date</p>
+        <p>{study.school}</p>
+        <p>{study.study}</p>
+        <p>{study.graduation}</p>
       </article>
       <article className={styles.article}>
-        <p>Company</p>
-        <p>Position</p>
-        <p>Date</p>
+        <p>{experience.company}</p>
+        <p>{experience.position}</p>
+        <p>{experience.responsibilities}</p>
+        <p>{experience.startDate}</p>
       </article>
     </section>
   );

@@ -1,6 +1,8 @@
 import UserInfo from './UserInfo';
 import EducationInfo from './EducationInfo';
 import ExperienceInfo from './ExperienceInfo';
+import Form from './Form';
+import Button from './Button';
 
 function InfoDetails({
   onUserEnter,
@@ -12,7 +14,7 @@ function InfoDetails({
   onShowDisplay,
 }) {
   return (
-    <section>
+    <Form>
       <UserInfo
         onUserEnter={onUserEnter}
         user={user}
@@ -28,7 +30,8 @@ function InfoDetails({
         experience={experience}
         onShowDisplay={onShowDisplay}
       />
-    </section>
+      <Button onButtonPress={onShowDisplay} />
+    </Form>
   );
 }
 

@@ -1,9 +1,9 @@
 import styles from '../styles/Button.module.css';
 
-function Button({ type = 'submit', onUserEnter }) {
+function Button({ type = 'submit', onButtonPress }) {
   const onButtonClick = event => {
     event.preventDefault();
-    onUserEnter(true);
+    onButtonPress(true);
   };
   return (
     <button className={styles.button} onClick={onButtonClick} type={type}>

@@ -1,17 +1,15 @@
-import Form from './Form';
+import FormGroup from './FormGroup';
 import FormInput from './FormInput';
 import Heading from './Heading';
-import ButtonControls from './ButtonControls';
 
 function UserInfo({
   onUserEnter: { setEmail, setName, setContact },
   user: { name, email, contact },
-  onShowDisplay,
 }) {
   return (
     <>
       <Heading title='User Information' />
-      <Form>
+      <FormGroup>
         <FormInput
           onFormEnter={setName}
           formText={name}
@@ -33,8 +31,7 @@ function UserInfo({
           label='Phone Number'
           id='number'
         />
-        <ButtonControls onButtonPress={onShowDisplay} />
-      </Form>
+      </FormGroup>
     </>
   );
 }

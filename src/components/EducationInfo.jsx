@@ -1,17 +1,15 @@
-import Form from './Form';
+import FormGroup from './FormGroup';
 import FormInput from './FormInput';
 import Heading from './Heading';
-import ButtonControls from './ButtonControls';
 
 function EducationInfo({
   onStudyEnter: { setSchool, setStudy, setGraduation },
   study: { school, graduation, study },
-  onShowDisplay,
 }) {
   return (
     <>
       <Heading title='Education' />
-      <Form>
+      <FormGroup>
         <FormInput
           type='text'
           label='School'
@@ -33,8 +31,7 @@ function EducationInfo({
           onFormEnter={setGraduation}
           formText={graduation}
         />
-        <ButtonControls onButtonPress={onShowDisplay} />
-      </Form>
+      </FormGroup>
     </>
   );
 }

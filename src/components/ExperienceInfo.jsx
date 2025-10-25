@@ -1,7 +1,6 @@
-import Form from './Form';
 import FormInput from './FormInput';
 import Heading from './Heading';
-import ButtonControls from './ButtonControls';
+import FormGroup from './FormGroup';
 
 function ExperienceInfo({
   onExperienceEnter: {
@@ -11,12 +10,11 @@ function ExperienceInfo({
     setPosition,
   },
   experience: { company, startDate, responsibilities, position },
-  onShowDisplay,
 }) {
   return (
     <>
       <Heading title='Experience' />
-      <Form>
+      <FormGroup>
         <FormInput
           type='text'
           label='Company'
@@ -45,8 +43,7 @@ function ExperienceInfo({
           onFormEnter={setStartDate}
           formText={startDate}
         />
-        <ButtonControls onButtonPress={onShowDisplay} />
-      </Form>
+      </FormGroup>
     </>
   );
 }
